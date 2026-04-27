@@ -1,0 +1,63 @@
+{
+    "asr": {
+        "whisper-small": {
+            "model": "whisper-small",
+            "samples": 6839,
+            "wer": 0.4007454353740359,
+            "wer_sd": 0.0,
+            "cer": 0.15447301888469472,
+            "semantic_similarity": 0.7413227650863112,
+            "latency_ms": 380.75838784129843,
+            "empty_preds": 4
+        },
+        "adapter": {
+            "model": "adapter",
+            "samples": 6839,
+            "wer": 0.5882934432466527,
+            "wer_sd": 0.0,
+            "cer": 0.3900106213117777,
+            "semantic_similarity": 0.7352239588952493,
+            "latency_ms": 790.4684317009127,
+            "empty_preds": 0
+        },
+        "whisper-large": {
+            "model": "whisper-large",
+            "samples": 6839,
+            "wer": 0.1529434749423051,
+            "wer_sd": 0.0,
+            "cer": 0.05524457112835057,
+            "semantic_similarity": 0.8551810628819366,
+            "latency_ms": 484.8644793042315,
+            "empty_preds": 0
+        }
+    },
+    "ast": {
+        "e2e": {
+            "mode": "e2e",
+            "samples": 1695,
+            "bleu": 36.13822480984613,
+            "bleu_sd": 0.0,
+            "semantic_similarity": 0.7584749760111698,
+            "latency_ms": 525.9363513428905,
+            "empty_preds": 9
+        },
+        "adapter": {
+            "mode": "adapter",
+            "samples": 1695,
+            "bleu": 1.8420728765433443,
+            "bleu_sd": 0.0,
+            "semantic_similarity": 0.35996024794876536,
+            "latency_ms": 4498.926532936659,
+            "empty_preds": 0
+        },
+        "oracle": {
+            "mode": "oracle",
+            "samples": 1695,
+            "bleu": 48.10442220299733,
+            "bleu_sd": 0.0,
+            "semantic_similarity": 0.9012792270267956,
+            "latency_ms": 114.42164291674409,
+            "empty_preds": 0
+        }
+    }
+}

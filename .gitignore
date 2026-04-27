@@ -1,0 +1,55 @@
+# Datasets
+datasets/
+dataset/
+extracted_data/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter
+.ipynb_checkpoints
+
+# Models and Checkpoints
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.h5
+checkpoint/
+
+# Logs and outputs
+asr/logs/
+asr/outputs/
+speech_translation/logs/
+speech_translation/outputs/
+reports/run_full_benchmarks/chunk_*/
+reports/run_50_validation/asr_logs/
+reports/run_50_validation/ast_logs/
+
+# Final delivery
+# Keep final_delivery as it contains the summary reports
+!final_delivery/
+
+# OS
+.DS_Store
+Thumbs.db
